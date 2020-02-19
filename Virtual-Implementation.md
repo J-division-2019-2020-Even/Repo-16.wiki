@@ -1,2 +1,2 @@
-|Sl.No|Part Name|Material with which the part is made up of|Specification of the part|Quantity Required|
+****|Sl.No|Part Name|Material with which the part is made up of|Specification of the part|Quantity Required|****
 |-----|---------|------------------------------------------|-------------------------|-----------------|
