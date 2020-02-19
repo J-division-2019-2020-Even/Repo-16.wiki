@@ -2,8 +2,11 @@
 |-----|---------|------------------------------------------|-------------------------|-----------------|--------|
 |1|Board(Play area)|Acrylic sheets|-|1|-|
 |2|Ball falling Column|Acrylic sheets|-|2|To hold the Ball|
-|3|Proximity Sensors|-|2|
+|3|Proximity Sensors|-||2|
 |4|Hinger|-|-|2|
 |5|Motors|-|-|4|
 |6|Aurdino|-|-|2|
-|7|Belt|-|-|2|
+|7|Belts|-|-|2|
+|8|Ball|rubber |Light weight|1|-|
+|9|Racket|-|-|2|-|
+|10|Nobe|-|-|2|-|
