@@ -1,5 +1,4 @@
 |Sl.No|Part Name|Material with which the part is made up of|Specification of the part|Quantity Required|Fabrication Process if needed|
-
 |-----|---------|------------------------------------------|-------------------------|-----------------|--------|
 
 |1|Board(Play area)|Acrylic sheets|-|1|
