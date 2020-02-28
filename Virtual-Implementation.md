@@ -12,6 +12,7 @@
 |9|Racket|-|-|2|-|
 |10|Joysticks|-|-|2|-|
 |11|Two way tape|-|-|1|-|
+|12|Rods|Metal|3 feet, 24 mm diameter|4|-|
 
 ****FLOWCHART****
 
