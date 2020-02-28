@@ -7,7 +7,7 @@
 |4|Hinges|Acrylic sheets|-|2|
 |5|Motors|-|60rpm|4|
 |6|Aurdino|-|-|2|
-|7|Belts|track belts|light weight|2|
+|7|Belts|track belts|light weight|4|
 |8|Ball|rubber |Light weight|1|-|
 |9|Racket|-|-|2|-|
 |10|Joysticks|-|-|2|-|
