@@ -21,5 +21,5 @@
 
 ***circuit diagram***
 
-![](https://github.com/J-division-2019-2020-Even/Repo-16/blob/master/circuit%20diagram.jpeg)
+![](https://github.com/J-division-2019-2020-Even/Repo-16/blob/master/circuit%202%203rd%20march.png)
 
