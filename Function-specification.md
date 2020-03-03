@@ -6,3 +6,4 @@
 |Sense the ball|The racket sense the ball while hitting|
 |motion of the racket| Motion of the racket control through joysticks|
 |Indication|The ball falls column red light and opposite side green light|
+
