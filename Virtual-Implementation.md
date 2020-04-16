@@ -3,11 +3,11 @@
 |-----|---------|------------------------------------------|-------------------------|-----------------|--------|
 |1|Outer Casing|Acrylic sheets|4 x 4 feet|2 sheets|cutting|
 |2|Ball falling Column|Foam sheets|4 x 4 feet|2 sheets|cutting and bending|
-|3|Proximity Sensors|-|-|2|
-|4|Hinges|Acrylic sheets|-|2|
-|5|Motors|-|60rpm|4|
+|3|Ultrasonic Sensors|-|-|2|
+|4|Hinges|lightweight Plastic|-|2|
+|5|Motors|-|120rpm and 150rpm|4|
 |6|Aurdino|-|-|2|
-|7|Track Belts|-|7 feet|-|
+|7|Timer Belts|-|7 feet|-|
 |8|Ball|rubber |Light weight|1|-|
 |9|Racket|-|-|2|-|
 |10|Joysticks|-|-|2|-|
