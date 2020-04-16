@@ -2,7 +2,7 @@
 |Sl.No|Part Name|Material with which the part is made up of|Specification of the part|Quantity Required|Fabrication Process if needed|
 |-----|---------|------------------------------------------|-------------------------|-----------------|--------|
 |1|Outer Casing|Acrylic sheets|4 x 4 feet|2 sheets|cutting|
-|2|Ball falling Column|Acrylic sheets|4 x 4 feet|2 sheets|cutting and bending|
+|2|Ball falling Column|Foam sheets|4 x 4 feet|2 sheets|cutting and bending|
 |3|Proximity Sensors|-|-|2|
 |4|Hinges|Acrylic sheets|-|2|
 |5|Motors|-|60rpm|4|
