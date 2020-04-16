@@ -26,3 +26,8 @@
 ****Motor sizing and Battery sizing****
 
 ![MOTOR SIZING AND BATTERY SIZING](https://github.com/J-division-2019-2020-Even/Repo-16/blob/master/motorsizing%20github.png)
+
+
+
+
+![](C:\Users\hp\Pictures\Screenshots\Screenshot (44).png)
