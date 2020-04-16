@@ -21,7 +21,7 @@
 
 ***circuit diagram***
 
-![](https://github.com/J-division-2019-2020-Even/Repo-16/blob/master/circuit%202%203rd%20march.png)
+![](https://github.com/J-division-2019-2020-Even/Repo-16/blob/master/16%20april%20circuit%20diagram.png)
 
 ****Motor sizing and Battery sizing****
 
