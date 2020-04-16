@@ -34,4 +34,4 @@
 
 ****Bill Of Materials****
 
-![](https://github.com/J-division-2019-2020-Even/Repo-16/blob/master/BOM.jpeg)
+
